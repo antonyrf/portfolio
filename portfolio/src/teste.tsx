@@ -1,8 +1,11 @@
 import styled from 'styled-components'
-import App from './App'
+
+const Botao = styled.button`
+  background-color: red;
+`
 
 function Teste() {
-  return <div>Olá</div>
+  return <Botao>Clique aqui</Botao>
 }
 
 export default Teste
